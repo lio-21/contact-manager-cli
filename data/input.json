@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Анна", "email": "ANNA@MAIL.COM", "company": "Acme", "group": "work", "active": true, "rating": 4.8},
+  {"id": 2, "name": "Иван", "email": "ivan@mail.com", "company": "Globex", "group": "Work", "active": true, "rating": 4.2},
+  {"id": 3, "name": "Мария", "email": "maria@mail.com", "company": "Acme", "group": "friends", "active": false, "rating": 3.9},
+  {"id": 4, "name": "Дмитрий", "email": "dmitry@mail.com", "company": "Initech", "group": "clients", "active": true, "rating": 5.0},
+  {"id": 5, "name": "Елена", "email": "elena@mail.com", "company": "Globex", "group": "work", "active": true, "rating": 4.5}
+]
