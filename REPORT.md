@@ -31,7 +31,7 @@
 Команда запуска:
 ```powershell
 python -m pytest -v
-python -m pytest --cov=src/contact_manager --cov-report=term-missing
+python -m pytest --cov=src/contact_manager --cov-report=term-missing```
 - **17 passed in 0.19s** — все тесты проходят.
 - **Покрытие кода: 89%** (212 инструкций, пропущено 23) при требовании не менее 70%.
 
